@@ -1,13 +1,13 @@
                        JavaScript 计时器
 1.什么是JavaScript计时器？
-JavaScript 一个设定的时间间隔之后来执行代码，我们称之为计时事件。
+    JavaScript 一个设定的时间间隔之后来执行代码，我们称之为计时事件。
 2.两种类型的计时器
-在 JavaScritp 中使用计时事件是很容易的，两个关键方法是:
+   在 JavaScritp 中使用计时事件是很容易的，两个关键方法是:
 setInterval() - 每隔一定的时间间隔就触发一次指定的代码。
 setTimeout() - 仅在指定的延迟时间之后触发一次代码。
 注：setInterval和setTimeout是HTML DOM window对象的两个方法。
 3.两种计时器的实现方法
- 3.1 setInterval()
+  3.1 setInterval()
 语法：
 **window.setInterval("javascript function",milliseconds);**
 window.setInterval方法可以不用window前缀,直接用setInterval()。
