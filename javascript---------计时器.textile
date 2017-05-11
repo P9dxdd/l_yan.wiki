@@ -1,0 +1,72 @@
+                       JavaScript 计时器
+1.什么是JavaScript计时器？
+JavaScript 一个设定的时间间隔之后来执行代码，我们称之为计时事件。
+2.两种类型的计时器
+在 JavaScritp 中使用计时事件是很容易的，两个关键方法是:
+setInterval() - 每隔一定的时间间隔就触发一次指定的代码。
+setTimeout() - 仅在指定的延迟时间之后触发一次代码。
+注：setInterval和setTimeout是HTML DOM window对象的两个方法。
+3.两种计时器的实现方法
+ 3.1 setInterval()
+语法：
+**window.setInterval("javascript function",milliseconds);**
+window.setInterval方法可以不用window前缀,直接用setInterval()。
+setInterval()的第一个参数是函数，第二个参数是间隔的毫秒数。注: 1000 毫秒是一秒。
+举例：
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>计时器setInterval()的使用</title>
+</head>
+<body>
+<p>单击按钮后每5秒出现一个"加油"的警告框</p>
+<p>再次点击警告框后每5秒出现新的警告框，这将一直执行 ...</p>
+<button onclick="myClick()">点我</button>
+<script>
+    function myClick(){
+        setInterval(function(){alert("加油！")},5000);
+    }
+</script>
+</body>
+</html>
+如何停止:
+clearInterval()用于停止setInterval()方法执行的函数。
+语法：window.clearInterval(intervalVariable);
+要使用clearInterval()方法，在创建计时方法的时候必须使用全局变量:
+myVar=setInterval("javascript function",minlliseconds);再使用clearInterval()来停止执行。
+ 3.2 setTimeout()
+语法：
+window.setTimeout("JavaScript函数",毫秒数);
+setTimeout()的第一个参数是含有javascript语句的字符串，类似"alert(5seconds)",或者对函数的调用，类似alertMsg();
+举例:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>计时器</title>
+</head>
+<body>
+<p>点击按钮</p>
+<button onclick="myFunc()">点我</button>
+<script>
+    function myFunc(){
+        setTimeout(function () {
+            alert("hello")
+        },2000);
+    }
+</script>
+</body>
+</html>
+如何停止:
+clearTimeout()方法用于停止setTimeout()方法的函数代码
+语法:clearTimeout(timeoutVariable);
+window.clearTimeout() 方法可以不使用window 前缀。要使用clearTimeout() 方法, 你必须在创建超时方法中（setTimeout）使用全局变量:
+
+
+
+
+
+
+
+
