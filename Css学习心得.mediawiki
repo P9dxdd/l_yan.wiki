@@ -12,3 +12,11 @@
 总结：
  1.相对定位会保留其在文档流中的位置。而绝对定位完全会脱离文档流。
  2.绝对定位会参照最近的父元素是否有定位，以此元素进行定位。
+2.css段落的属性
+ text-align:段落水平对齐设置值:center、right、left、justify;
+ vertical-align：段落垂直对齐设置值：sub、super、top、middle、bottom、10px、-10px、相对于元素行高属性的百分比
+ letter-spacing:字母的间距
+ word-spacing：单词的间距
+ line-height：文本行高
+ text-indent：缩进方式
+ white-space：排版方式设置值：normal、pre、nowrap
