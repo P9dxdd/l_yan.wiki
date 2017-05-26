@@ -27,6 +27,7 @@
  background-repeat：背景重复方式设置
  background-position：背景位置设置
  background-attachment：固定或滚动背景设置值
+ 
 合并设置背景样式：
-eg:{background：#0c0 url(log.jpg) no-repeat bottom right }
-eg:border{solid 1px #ccc}
+ eg:{background：#0c0 url(log.jpg) no-repeat bottom right }
+ eg:border{solid 1px #ccc}
