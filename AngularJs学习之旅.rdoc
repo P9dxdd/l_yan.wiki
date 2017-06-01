@@ -60,7 +60,7 @@ AngularJS--之进阶
 
 1.Directive的用法
 使用Directive自定义HTML组件
-restrict：值可以取“E”即element的意思，可以在template以及replace中设置dom元素。取"A"意思是Attribute，也可在标签中使用。取“C”即为class的意思。
+restrict：值可以取“E”即element的意思，可以在template以及replace中设置dom元素。取"A"意思是Attribute，也可在标签中使用。取“C”即为class的意思。默认情况下是E。。。
 
 
 
