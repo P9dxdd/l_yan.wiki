@@ -20,3 +20,26 @@
 
 
 第二步：在列表外部添加一个容器（div），并且使用类名“navbar”和“navbar-default”
+
+
+带表单的导航条：类名 .navbar-form
+
+
+
+<form class="navbar-form navbar-left">
+
+
+
+  <div class="form-group">
+
+
+
+    <input type="text" class="btn btn-info" placeholder="请输入关键字">
+
+
+
+  </div>
+
+
+
+</form>
