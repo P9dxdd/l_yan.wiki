@@ -220,7 +220,7 @@ Bootstrap提供了12中js插件:
 
   ☑ 选项卡（Tab）：对应的插件文件“tab.js”
 
-  ☑ 提示框（Tooltips）：对应的插件文件“tooltop.js”
+  ☑ 提示框（Tooltips）：对应的插件文件“tooltip.js”
 
  ☑ 弹出框（Popover）：对应的插件文件“popover.js”
 
