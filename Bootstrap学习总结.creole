@@ -138,3 +138,34 @@ Bootstrap提供了两种分页导航：
 
 </ul>
 
+
+标签
+在一些Web页面中常常会添加一个标签用来告诉用户一些额外的信息，比如说在导航上添加了一个新导航项，可能就会加一个“new”标签，来告诉用户。这是新添加的导航项。Bootstrap框架中特意将这样的效果提取出来成为一个标签组件，并且以“.label”样式来实现高亮显示。
+使用方法：
+在span标签中这样使用
+
+
+
+
+<h3>Example heading
+
+
+ <span class="label label-default">New</span>
+
+
+
+</h3>
+
+和按钮元素button类似，label样式也提供了多种颜色：
+
+  ☑   label-deafult:默认标签，深灰色
+
+  ☑   label-primary：主要标签，深蓝色
+
+  ☑   label-success：成功标签，绿色
+
+  ☑   label-info：信息标签，浅蓝色
+
+  ☑   label-warning：警告标签，橙色
+
+  ☑   label-danger：错误标签，红色
