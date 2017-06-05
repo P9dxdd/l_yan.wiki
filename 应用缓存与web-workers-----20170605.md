@@ -25,7 +25,7 @@
 
 注：可以将项目中不需要更换的页面等数据进行缓存
  
-     ### web workers
+    ** ### web workers**
 
 1.什么是web workers
     web workers是运行在后台的JavaScript，独立于其他脚步，不会影响页面的性能。
