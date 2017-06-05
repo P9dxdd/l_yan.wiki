@@ -1,3 +1,6 @@
+
+**### ## # 应用缓存**
+
 1.什么是应用缓存
  
  html5引入了应用缓存，意味着web应用可进行缓存，并可在没有因特网连接时进行访问
@@ -22,3 +25,13 @@
 
 注：可以将项目中不需要更换的页面等数据进行缓存
  
+     ### web workers
+
+1.什么是web workers
+    web workers是运行在后台的JavaScript，独立于其他脚步，不会影响页面的性能。
+
+2.方法
+  postMesssage()-----用于向HTML页面传回一段消息
+  terminate()-----终止web worker，并释放浏览器/计算机资源
+3.事件
+ onmessage
