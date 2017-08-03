@@ -24,67 +24,69 @@
    
     width:100%;/*可以设置为占用父元素内容的比例*/
  
-   height:120px;/*也可以设置绝对值*/
+    height:120px;/*也可以设置绝对值*/
 
-  line-height:120px;/*指的是元素内部一行文字的高度，注意如果heigh和line-height相等，说明元素高度正好是一行文字的高度，所以显示效果
+    line-height:120px;/*指的是元素内部一行文字的高度，注意如果heigh和line-height相等，说明元素高度正好是一行文字的高度，所以显示效
 
-就是文字上下方向居中显示*/
+果就是文字上下方向居中显示*/
 
 4. 关于对齐，注意margin:auto;只要在元素有宽高的情况下才会实现居中效果哦，当然了元素必须是块级元素
   
-  text-align:center;/*元素内部文字对齐方向*/
+    text-align:center;/*元素内部文字对齐方向*/
 
-  text-align:justify;/*元素内部文字每一行宽度相等，且每行左右两边均对齐*/
+    text-align:justify;/*元素内部文字每一行宽度相等，且每行左右两边均对齐*/
 
-  margin:auto;/*可实现居中，注意设置宽高哦，不然宽度是100%，居中就没有什么意义啦*/
+    margin:auto;/*可实现居中，注意设置宽高哦，不然宽度是100%，居中就没有什么意义啦*/
 
-5. 边距，需要注意的是元素的边距就是占用元素空间的，因此一个元素占用宽度实际上是元素宽度width加上内边距的左右宽度之后再加上外边距的左右宽度,高度同理。
+5. 边距，需要注意的是元素的边距就是占用元素空间的，因此一个元素占用宽度实际上是元素宽度width加上内边距的左右宽度之后再加上外边距的左右
 
-  margin:1px 2px 3px 4px;/*外边距 上右下左*/
+ 宽度,高度同理。
+
+    margin:1px 2px 3px 4px;/*外边距 上右下左*/
  
-  padding:1px;/*内边距*/
+    padding:1px;/*内边距*/
 
 6. 关于浮动
 
-  float:left;
+    float:left;
  
-  float:right;
+    float:right;
 
-  clear:both;/*清除浮动*/
+    clear:both;/*清除浮动*/
 
 7. 关于超链接
 
-  a:link {color:#000;}/*未访问链接*/
+    a:link {color:#000;}/*未访问链接*/
 
-  a:visited {color:#000;}/*已访问链接*/
+    a:visited {color:#000;}/*已访问链接*/
 
-  a:hover {color:#00f;}/*鼠标移动到链接上*/
+    a:hover {color:#00f;}/*鼠标移动到链接上*/
 
-  a:active{color:#00f;}/*鼠标点击时*/
+    a:active{color:#00f;}/*鼠标点击时*/
  
-  a{ text-decoration:none;}/*去掉自带的下划线的方法*/
+    a{ text-decoration:none;}/*去掉自带的下划线的方法*/
 
 8. 关于列表，可以自定义自带的列表左侧图标
   
-   list-style-image:url('list_logo.gif');/*自定义列表的图表*/
+     list-style-image:url('list_logo.gif');/*自定义列表的图表*/
 
 9. 关于表格，常用定义如下，先使边框变成一条，然后定义边框样式
 
- table
+   table
    {
-    border-collapse:collapse;/*边框线一条*/
+      border-collapse:collapse;/*边框线一条*/
    }
 
-  table,th,td{
+   table,th,td{
   
-  border:1px solid black;
+     border:1px solid black;
   
-  border-width:5px;
+     border-width:5px;
 
-  border-style:solid;
+     border-style:solid;
 
-  border-color:blue;
-  
+     border-color:blue;
+   
  }
 
 10. css的选择器
